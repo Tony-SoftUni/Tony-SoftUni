@@ -1,16 +1,13 @@
-## Hi there 👋
+# Tony Marinov  
+Business Teacher at SoftUni BUDITEL  
 
-<!--
-**Tony-SoftUni/Tony-SoftUni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Focused on AI for Business, digital skills, and practical startup and entrepreneurship education.
 
-Here are some ideas to get you started:
+## Teaching Areas
+- Management (Grade 10)
+- Business Communications (Grade 11)
+- Business Information Systems (Grade 12)
+- AI for Business (Grade 12)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Educational Focus
+Bridging business, technology, and real-world skills for future entrepreneurs.
